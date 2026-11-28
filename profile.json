@@ -1,0 +1,71 @@
+{
+  "github_username": "mehul965",
+  "name": "Mehul Kumar",
+  "title": "AI / ML Engineer  •  Backend Developer  •  LeetCode Knight",
+  "tagline": "Building multi-agent LLM apps, RAG pipelines and production-style ML APIs",
+  "about": "Computer Science undergraduate focused on <b>applied AI systems</b> — multi-agent LLM applications, RAG pipelines and ML APIs built with FastAPI, FAISS and MLflow.",
+  "about_2": "Backed by a strong DSA foundation (LeetCode Knight, Top 4.12% globally). Currently pursuing B.Tech in CS at Jagannath University, Jaipur.",
+  "traits": ["🛡️ Problem Solver", "🤖 AI Builder", "⚡ Quick Learner", "🎯 Consistent"],
+  "quote": "Consistency beats intensity — one problem, one commit, every single day.",
+
+  "socials": {
+    "linkedin": "https://www.linkedin.com/in/mehul965",
+    "leetcode": "https://leetcode.com/u/mehul965/",
+    "email": "mehulkumar2k5@gmail.com"
+  },
+  "leetcode_username": "mehul965",
+
+  "focus": [
+    {"label": "Multi-Agent LLM & RAG Systems", "percent": 85},
+    {"label": "FastAPI Backends & REST APIs", "percent": 85},
+    {"label": "ML Pipelines & MLflow Tracking", "percent": 80},
+    {"label": "DSA & Problem Solving", "percent": 90}
+  ],
+
+  "skills": [
+    {"title": "⚡ Languages", "items": ["Python", "C++", "C", "Java", "SQL:mysql:4479A1"]},
+    {"title": "🤖 AI / GenAI", "items": ["OpenAI API:openai:white", "RAG::", "FAISS::", "Sentence Transformers::", "LLM Agents::", "Intent Classification::"]},
+    {"title": "📊 ML & MLOps", "items": ["Scikit-learn:scikitlearn:F7931E", "XGBoost::", "LightGBM::", "Pandas:pandas:150458", "NumPy:numpy:013243", "MLflow:mlflow:0194E2", "Streamlit", "OpenCV:opencv:5C3EE8"]},
+    {"title": "⚙️ Backend & APIs", "items": ["FastAPI", "REST API::", "JWT Auth:jsonwebtokens:white", "Pytest:pytest:0A9EDC"]},
+    {"title": "🗄️ Databases", "items": ["MongoDB", "SQLite", "MySQL"]},
+    {"title": "🛠️ Tools & Frontend", "items": ["Docker", "Git", "GitHub:github:white", "VS Code:visualstudiocode:007ACC", "Jupyter:jupyter:F37626", "HTML5", "CSS3", "JavaScript"]}
+  ],
+
+  "projects": [
+    {"name": "AI Customer Support Assistant", "emoji": "🤖", "subtitle": "Multi-Agent RAG System",
+     "desc": "Multi-agent backend that classifies support messages by intent and routes them to billing, technical, product, complaint and FAQ agents. RAG with FAISS, JWT auth, sentiment-based escalation to tickets, Dockerized and pytest-covered.",
+     "tags": ["FastAPI", "OpenAI API:openai:white", "FAISS::", "MongoDB", "Docker"],
+     "live": "", "source": ""},
+    {"name": "EMIPredict AI", "emoji": "💰", "subtitle": "ML Risk Model + MLflow",
+     "desc": "End-to-end EMI eligibility classifier and safe-EMI regressor on 400K+ records. 6 models tracked in MLflow — XGBoost hit 98.6% accuracy and 0.999 R², served via a multi-page Streamlit app.",
+     "tags": ["Python", "XGBoost::", "MLflow:mlflow:0194E2", "Streamlit"],
+     "live": "", "source": ""},
+    {"name": "Tourism Experience Analytics", "emoji": "🧭", "subtitle": "Hybrid Recommender",
+     "desc": "Analytics pipeline with visit-mode classifier, rating predictor and a hybrid (collaborative + content-based) recommender evaluated on RMSE, Precision@5 and MAP@5, with cold-start support.",
+     "tags": ["Python", "Scikit-learn:scikitlearn:F7931E", "SQL:mysql:4479A1", "Streamlit"],
+     "live": "", "source": ""},
+    {"name": "Zomato Review Sentiment", "emoji": "🍽️", "subtitle": "NLP Classifier",
+     "desc": "TF-IDF + Logistic Regression sentiment classifier on real restaurant reviews, reaching 83% accuracy.",
+     "tags": ["Python", "NLTK::", "Scikit-learn:scikitlearn:F7931E"],
+     "live": "", "source": ""},
+    {"name": "Real-Time Face Detection", "emoji": "👁️", "subtitle": "Computer Vision",
+     "desc": "Live webcam face detection with OpenCV Haar cascades, grayscale preprocessing and real-time bounding boxes.",
+     "tags": ["Python", "OpenCV:opencv:5C3EE8"],
+     "live": "", "source": ""},
+    {"name": "Interactive Tic-Tac-Toe", "emoji": "🎮", "subtitle": "Python GUI Game",
+     "desc": "Human-vs-computer game with clean OOP design, Tkinter canvas rendering and a NumPy board.",
+     "tags": ["Python", "NumPy:numpy:013243", "Tkinter::"],
+     "live": "", "source": ""}
+  ],
+
+  "repos": [],
+
+  "achievements": [
+    {"value": "Knight · 1919", "label": "LeetCode contest rating (Top 4.12% global)", "emoji": "🏅"},
+    {"value": "314+", "label": "DSA problems solved (62 Hard)", "emoji": "⚡"},
+    {"value": "245 days", "label": "Longest coding streak", "emoji": "🔥"},
+    {"value": "IIT Certified", "label": "Python for DS · C · Software Testing", "emoji": "🎓"}
+  ],
+
+  "footer": "Let's Build Something Amazing Together 🚀"
+}

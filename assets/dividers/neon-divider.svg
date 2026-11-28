@@ -1,0 +1,7 @@
+<svg width="800" height="40" viewBox="0 0 800 40" xmlns="http://www.w3.org/2000/svg">
+<defs><filter id="g" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<line x1="100" y1="20" x2="700" y2="20" stroke="#1a1a24" stroke-width="2"/>
+<line x1="300" y1="20" x2="500" y2="20" stroke="#b026ff" stroke-width="3" filter="url(#g)"/>
+<polygon points="400,15 405,20 400,25 395,20" fill="#00f0ff" filter="url(#g)"/>
+<polygon points="100,17 103,20 100,23 97,20" fill="#333"/><polygon points="700,17 703,20 700,23 697,20" fill="#333"/>
+</svg>
